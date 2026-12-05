@@ -1,0 +1,436 @@
+---
+title: "les cinq étoiles"
+subtitle: "qui pointent vers Jésus-Christ"
+image: "www/img/384664main_ero_stephan_quintet_4x3_946-710_quintet.jpg"
+title-slide-attributes:
+  data-background-image: /www/img/cinq_etoiles/384664main_ero_stephan_quintet_4x3_946-710_quintet.jpg
+  data-background-size: 45%
+  data-background-opacity: "0.35"
+format:
+  revealjs:
+    include-after-body: pen-remote.js
+    slide-number: true
+    ignore-empty-slides: true
+    multiplex:
+      secret: "17860396705995074245"
+      id: "e0b4a6bcc5337383"
+      url: "http://localhost:1948"
+    theme: [solarized]
+    css: /www/styles/two_columns.css
+editor: 
+  markdown: 
+    wrap: 72
+---
+
+<!-- ================================================================comment -->
+
+## 1. l'astre qui sort de Jacob
+
+:::::: columns
+::: {.column width="35%"}
+![Flandrin painting. Source: Fine Arts America](/www/img/cinq_etoiles/balaam_image_ac3bb0d2-4b69-44ea-a9bf-a96198c77650.jpg "Title: An elephant"){width="400"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="50%"}
+Balaam prononça cet oracle: ... *»Je le vois, mais non pour maintenant,
+je le contemple, mais non de près:*
+
+> *un **astre sort de Jacob**, un **sceptre s'élève d'Israël**.*
+
+*Il transperce les flancs de Moab et renverse tous les descendants de
+Seth.* 
+
+Nombres 24:17
+:::
+::::::
+
+::: notes
+**les commentateurs comprennent l'étoile et le sceptre comme les symboles 
+prophétiques du Messie et du  Roi d'Israël.**
+
+1.  Balaam’s Prophecy: "A Star Out of Jacob" Scripture: Numbers 24:17
+    Theological Significance: Messianic kingship and divine sovereignty.
+    Commentary Consensus: In Balaam’s fourth oracle, the paired imagery
+    of a Star and a Scepter functions as a Hebrew parallelism denoting
+    an illustrious future monarch. Keil and Delitzsch note that while
+    the prophecy found an initial, partial fulfillment in King David’s
+    military victories over Moab and Edom (2 Samuel 8), its ultimate
+    horizon belongs to "the end of the days"—pointing to the Messiah who
+    subdues all spiritual enemies of God's people. Albert Barnes and the
+    Cambridge Bible for Schools and Colleges highlight that early Jewish
+    Targums explicitly interpreted this star as the Messiah (which later
+    inspired the 2nd-century rebel leader Simon bar Kokhba, literally
+    "Son of the Star"). Christian commentators view Jesus as the true
+    fulfillment of this royal emblem.
+:::
+
+<!-- ================================================================comment -->
+
+## 2. l'étoile d'Orient
+
+:::::: columns
+::: {.column width="35%"}
+![Conjonction de Jupiter et Saturne. Source: abriendomundo / Getty Images](/www/img/cinq_etoiles/conjonction_image_ec471588-19cc-4252-aaa7-ddbedec020b0.jpg ){width="400"}
+
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="50%"}
+Or des mages venus d'Orient arrivèrent à Jérusalem 2 et dirent:  _«Où est le **roi des Juifs** qui vient de naître?_
+
+> _En effet, nous avons vu **son étoile en Orient** et nous sommes venus pour l'adorer.»_
+
+Matt2:2
+:::
+::::::
+
+::: notes
+2.  The Star of Bethlehem: "His Star in the East" Scripture: Matthew
+    2:1–12 Theological Significance: The celestial announcement of the
+    incarnate King to the Gentile nations. Commentary Consensus:
+    Commentators uniformly connect the Magi's recognition of "his star"
+    (astēr) to the widespread ancient expectation rooted in Numbers
+    24:17. Origen argued that the Magi, likely Babylonian
+    astronomer-scholars familiar with Jewish prophecies through the
+    diaspora, deduced that the appearance of an extraordinary celestial
+    body coincided with the birth of the foretold King of the Jews. John
+    Chrysostom emphasized the miraculous behavior of the
+    star—specifically its ability to lead the travelers south from
+    Jerusalem to Bethlehem and stand over a specific dwelling (Matthew
+    2:9)—arguing it acted under direct divine agency rather than
+    ordinary astronomical mechanics. Matthew Henry observes that the
+    star served as a sign to the Gentiles, drawing them to Christ while
+    the religious leaders in Jerusalem, despite possessing the written
+    Scriptures, remained spiritually unmoved.
+:::
+
+<!-- ================================================================comment -->
+
+## l'éclipse de Golgotha
+
+:::::: columns
+::: {.column width="25%"}
+![Total solar eclipse corona. Source: Nils Wendik / Getty Images Images](/www/img/cinq_etoiles/Solar_eclipse_licensed-image.jpg){width="400"}
+
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+> A midi, il y eut des ténèbres sur tout le pays, jusqu'à trois heures de l'après-midi. 
+
+_34 Et à trois heures de l'après-midi, Jésus s'écria d'une voix forte: «Eloï, Eloï, lama sabachthani?» – ce qui signifie: Mon Dieu, mon Dieu, **pourquoi m'as-tu abandonné?**_
+
+Marc 15:34
+
+:::
+::::::
+
+::: notes
+au jour de la crucifixion l'astre du jour s'efface devant la colère de
+Dieu et Jésus s'écrie "Mon Père, pourquoi m'as-tu abandonné ?"
+
+A solar eclipse over Jerusalem does not provide a reliable astronomical
+date for the crucifixion of Jesus. Astronomical retrocalculations and
+biblical chronology show a clear mismatch between solar eclipses visible
+in Judea and the dates historians consider plausible for the crucifixion
+(most commonly April 7, 30 CE or April 3, 33 CE). Why a Solar Eclipse
+Fails to Date the CrucifixionNo eclipse over Jerusalem on traditional
+dates: Astronomical eclipse catalogs (such as NASA's five-millennium
+eclipse data) show no solar eclipse visible over Jerusalem on either
+April 7, 30 CE or April 3, 33 CE.Passover moon geometry: The synoptic
+gospels place the crucifixion around Passover (Nisan 14/15 in the
+lunisolar calendar), which falls at or near a full moon. A solar eclipse
+can only occur at a new moon (roughly two weeks apart from a full moon),
+making a natural solar eclipse at Passover astronomically impossible.The
+November 24, 29 CE eclipse: A solar eclipse did occur on November 24, 29
+CE (visible as a deep partial eclipse in Jerusalem in the morning and
+near-total/total further north in Anatolia/Bithynia, later cited by
+ancient writers like Phlegon). However, November falls outside the
+spring Passover window, and most scholars date Jesus's ministry and
+death slightly later rather than tying the crucifixion itself to that
+date. Theological/literary motif vs. eclipse: In the gospel accounts
+(such as Matthew 27:45, Mark 15:33, Luke 23:44–45), midday darkness is
+presented as a dramatic/theological sign rather than a standard solar
+eclipse—and early Christian apologists (such as Tertullian and Origen)
+actually argued that the darkness could not be an ordinary solar eclipse
+precisely because of the Passover full moon.Lunar Eclipse Connection (33
+CE)When astronomical modeling is discussed in connection with the April
+3, 33 CE date, it involves a partial lunar eclipse visible in Jerusalem
+around moonrise/evening—not a solar eclipse. Even then, historians treat
+it as a calendrical/astronomical check on the date of a Passover evening
+rather than proof of the crucifixion itself. NASA's Lunar Eclipse
+Discovery Matches Crucifixion Date This video is relevant because it
+addresses the astronomical modeling of eclipses around the traditional
+crucifixion chronology and highlights why eclipse alignments are
+frequently debated in dating Jesus's death.
+:::
+
+<!-- ================================================================comment -->
+
+## 3. l'étoile du matin
+
+:::::: columns
+::: {.column width="25%"}
+![Source: Gemini](/www/img/cinq_etoiles/peter_image_faa395e2-d810-4253-aa48-02fda22ed0a1.jpg){width="400"}
+
+
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+_considérons comme d'autant plus certaine la parole des prophètes: Vous faites bien de lui prêter attention comme à une lampe qui brille dans un lieu obscur jusqu'à ce que le jour commence à poindre_
+
+> et que l'étoile du matin se lève dans votre cœur.
+
+2 Pi 1:19
+:::
+::::::
+
+::: notes
+3.  The Apostolic Assurance: "Until the Morning Star Rises" Scripture: 2
+    Peter 1:19 Theological Significance: Inner spiritual illumination
+    and the anticipation of Christ's Second Coming. Commentary
+    Consensus: Peter urges believers to hold fast to the prophetic
+    Scriptures as a lamp shining in a dark place until the day dawns and
+    the phosphoros rises in their hearts. Exegetes explain that this
+    operates on two levels: eschatologically, it refers to Christ’s
+    Parousia (Second Coming), when the darkness of the present age ends
+    and the full daylight of His kingdom begins; experientially, it
+    signifies Christ Himself dawning within the believer's heart,
+    replacing partial prophetic glimpses with full spiritual clarity and
+    assurance.
+:::
+
+<!-- ================================================================comment -->
+
+## 4. l'étoile du matin
+
+:::::: columns
+::: {.column width="25%"}
+![Ana Mendez Ferrell, Morning Star. Source: Prophetic Art Gallery.](/www/img/cinq_etoiles/dumatin_image_88d91561-ab1e-422d-a8de-7bad5232252b_small.jpg){width="400"}
+
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+_Au vainqueur, à celui qui accomplit mes œuvres jusqu'à la fin, je donnerai autorité sur les nations. 27 Il les dirigera avec **un sceptre de fer**, comme on brise les vases d'argile, ainsi que moi-même j'en ai reçu le pouvoir de mon Père,_
+
+> 28 et je lui donnerai l'étoile du matin. 
+:::
+::::::
+
+::: notes
+4.  The Promise to Overcomers: "I Will Give Him the Morning Star"
+    Scripture: Revelation 2:28 Theological Significance: Shared royal
+    authority and intimate fellowship with the risen Christ. Commentary
+    Consensus: Addressing the church in Thyatira, the risen Jesus
+    promises authority over the nations alongside the gift of "the
+    morning star." Marvin Vincent (Word Studies in the New Testament)
+    and the Pulpit Commentary note that because Jesus explicitly
+    identifies Himself by this exact title at the end of the book
+    (Revelation 22:16), the promise here is that Christ gives Himself to
+    the faithful believer. While the iron scepter (v. 27) represents
+    sovereign judgment, the morning star represents the bright,
+    beneficent side of Christ's reign—eternal light, victory over
+    darkness, and unbroken communion with Him.
+:::
+
+<!-- ================================================================comment -->
+
+## 5. l'étoile brillante
+
+:::::: columns
+::: {.column width="25%"}
+![The Transfiguration by Raphael 1516. Source: Vatican Museum](/www/img/cinq_etoiles/transfigure_image_f99fb557-95f4-4ac1-9fdb-92e2836ac47a.jpg){width="400"}
+
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+16 Moi Jésus, j'ai envoyé mon ange pour vous attester ces choses dans les Eglises. 
+
+> Je suis le rejeton de la **racine de David** et son descendant, **l'étoile brillante du matin**.»
+:::
+::::::
+
+::: notes
+5.  Christ's Self-Identification: "The Bright and Morning Star"
+    Scripture: Revelation 22:16 Theological Significance: The
+    culmination of Messianic prophecy and the herald of eternity.
+    Commentary Consensus: In the closing testimony of Scripture, Jesus
+    unites His human Davidic lineage ("the root and the offspring of
+    David") with His cosmic, divine identity ("the bright and morning
+    star"). Commentators such as Michael Wilcock and Matthew Henry point
+    out the astronomical significance of the metaphor: the morning star
+    appears in the darkest part of the night just before dawn,
+    announcing that sunrise is imminent. By claiming this title, Jesus
+    declares that He has ended the long night of sin and death and
+    stands as the absolute guarantee of the eternal day in the New
+    Creation (Revelation 21–22).
+:::
+
+<!-- ================================================================comment -->
+
+## la poursuite de l'étoile
+
+:::::: columns
+::: {.column width="25%"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+fixez et suivez leur course, tournez votre regard qui s'arrête au dessus
+de la croix.
+:::
+::::::
+
+::: notes
+these are not on public display
+:::
+
+<!-- ================================================================comment 
+
+## on storage
+
+:::::: columns
+::: {.column width="35%"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="55%"}
+:::
+::::::
+
+::: notes
+- le soleil la lune les étoiles tous les luminaires pour marquer le
+  temps le jour et la nuit
+
+- au dessus de l'étable pour les mages
+
+- dans la main de Jesus, il y en a sept
+
+- 16Moi Jésus, j’ai envoyé mon ange pour vous attester ces choses dans
+  les Eglises. Je suis le rejeton de la racine de David et son
+  descendant, l’étoile brillante du matin.»
+:::
+-->
+
+<!-- start of unofficial  ===========================================comment 
+
+## template
+
+:::::: columns
+::: {.column width="35%"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="55%"}
+:::
+::::::
+
+::: notes
+these are not on public display
+:::
+-->
+
+<!-- ======================================================================  
+
+## les étoiles originelles
+
+:::::: columns
+::: {.column width="25%"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+16 Dieu fit les deux grands luminaires, le plus grand pour présider au
+jour et le plus petit pour présider à la nuit. Il fit aussi les étoiles.
+17 Dieu les plaça dans l’étendue du ciel pour éclairer la terre, 18 pour
+dominer sur le jour et la nuit et pour séparer la lumière des ténèbres.
+Dieu vit que c’était bon. 19 Il y eut un soir et il y eut un matin. Ce
+fut le quatrième jour.
+:::
+::::::
+
+::: notes
+these are not on public display
+
+Authoritative biblical commentators—from Church Fathers like Origen and
+John Chrysostom to classic Reformed and historical-critical exegetes
+such as Matthew Henry, Keil and Delitzsch, Albert Barnes, and the Pulpit
+Commentary—trace five major scriptural passages where star imagery
+connects directly to the identity, birth, and return of Jesus Christ.
+:::
+-->
+
+<!-- ================================================================comment
+
+## le visage de Christ
+
+:::::: columns
+::: {.column width="25%"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+Il tenait dans sa main droite sept étoiles, de sa bouche sortait une
+épée aiguë à deux tranchants et son visage était comme le soleil
+lorsqu’il brille dans toute sa force. Signe de sa justice, manifestation
+de son amour.
+:::
+::::::
+
+::: notes
+these are not on public display
+:::
+ -->
+ 
+<!-- ================================================================comment 
+
+## les étoiles du retour
+
+:::::: columns
+::: {.column width="25%"}
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="60%"}
+Aussitôt après ces jours de détresse, le soleil s’obscurcira, la lune ne
+donnera plus sa lumière, les étoiles tomberont du ciel et les puissances
+célestes seront ébranlées. 30Alors le signe du Fils de l’homme
+apparaîtra dans le ciel; tous les peuples de la terre se lamenteront et
+ils verront le Fils de l’homme venir sur les nuées du ciel avec beaucoup
+de puissance et de gloire.
+:::
+::::::
+
+::: notes
+these are not on public display
+:::
+
+-->

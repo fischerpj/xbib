@@ -1,0 +1,52 @@
+---
+title: hello_multiplex
+format:
+  revealjs:
+    multiplex:
+      url: "https://192.168.8.245:1948"
+      secret: "17962302585976047231"
+      id: "9bcd8565f75ec318"
+execute:
+  echo: false
+---
+
+## Preparatory Infrastructure
+
+1. connect XPS laptop to use GL-MT300N-V2-1d2 WIFI router to grant it access to 192.168.8.1 (or connect automatically when presence is sensed) Check with ipconfig to indicate that XPS has a defined static IP4 address of **192.168.8.245**
+
+Wireless LAN adapter Wi-Fi:
+   Connection-specific DNS Suffix  . : lan
+   IPv4 Address. . . . . . . . . . . : **192.168.8.245**
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.8.1
+
+2. multiplex server in Docker must be running. Then Connect to multiplex server at https://192.168.8.245:1948/ in order to obtain the secret and token with https://192.168.8.245:1948/token as a json response of 
+{
+  "secret": "17962302585976047231",
+  "socketId": "9bcd8565f75ec318"
+}
+
+then reverberate these values in this.yaml keys.
+
+3. Render the quarto .qmd doc/ and get docs/posts/hello_multiplex/index.html and posts/hello_multiplex/index-speaker.html 
+
+4. Publish the two files index.html opened on XPS for casting on external  monitor / projector which is reacting on presenter's actions on index-speaker.html opened on tablet on front desk at presenter's fingertips.
+
+## Slide 1: Hello World
+
+Welcome to a synchronized Quarto Reveal.js presentation.
+
+- Advance this slide in the **speaker** view (`slides-speaker.html`).
+- Connected **audience** views (`slides.html`) follow automatically.
+
+---
+
+## Slide 2: Second Slide
+
+Fragments also sync in real time:
+
+::: {.incremental}
+- First point
+- Second point
+- Done!
+:::

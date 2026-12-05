@@ -1,0 +1,123 @@
+---
+title: "the Five Stars"
+subtitle: "pointing to Jesus-Christ"
+format:
+  revealjs:
+    theme: solarized
+    css: styles.css
+---
+
+> here you are
+
+```{r}
+library(highcharter)
+library(dplyr)
+library(tibble)
+
+timeline_israel <- tibble::tribble(
+  ~name,                         ~label,                      ~description,                                           ~x,
+  "Patriarches",                    "2000–1600 av. J.-C.",       "Abraham, Isaac, Jacob; Joseph en Égypte",            -1800,
+  "Séjour en Égypte & Exode",       "1600–1200 av. J.-C.",       "Moïse; sortie d'Égypte; Sinaï; Josué",               -1400,
+  "Juges",                          "1200–1020 av. J.-C.",       "Organisation tribale; Débora; Gédéon; Samson",       -1110,
+  "Monarchie unifiée",              "1020–930 av. J.-C.",        "Saül; David; Salomon; Temple",                       -975,
+  "Monarchie divisée",              "930–586 av. J.-C.",         "Israël & Juda; Élie; Isaïe; Jérémie",                -758,
+  "Exil à Babylone",                "586–538 av. J.-C.",         "Destruction du Temple; Ézéchiel; Daniel",            -562,
+  "Retour d'exil & période perse",  "538–332 av. J.-C.",         "Cyrus; reconstruction du Temple; Esdras; Néhémie",   -435,
+  "Période hellénistique",          "332–164 av. J.-C.",         "Alexandre; Séleucides; tensions religieuses",        -248,
+  "Période hasmonéenne",            "164–63 av. J.-C.",          "Maccabées; indépendance; Hasmonéens",                -113.5,
+  "Période romaine",                "63 av. J.-C.–70 ap. J.-C.", "Pompée; Hérode; naissance et ministère de Jésus",     3.5
+)
+
+# 1. Map year `x` onto a semi-circle from pi (left) to 0 (right)
+x_min <- min(timeline_israel$x)
+x_max <- max(timeline_israel$x)
+
+arc_points <- timeline_israel %>%
+  mutate(
+    t = (x - x_min) / (x_max - x_min),
+    theta = pi * (1 - t),
+    x_arc = cos(theta),
+    y_arc = sin(theta),
+    year = x
+  )
+
+# 2. Build smooth rainbow arc segments along the semi-circle
+rainbow_palette <- c(
+  "#E63946", "#F4A261", "#E9C46A", "#2A9D8F", "#219EBC",
+  "#3A86FF", "#5E60CE", "#7209B7", "#B5179E", "#F72585"
+)
+
+n_seg <- 100
+thetas_smooth <- seq(pi, 0, length.out = n_seg + 1)
+
+hc <- highchart() %>%
+  hc_chart(
+    type = "scatter",
+    height = 550
+  ) %>%
+  hc_title(text = "Histoire d'Israël — Arc chronologique") %>%
+  hc_subtitle(text = "Des Patriarches à la période romaine") %>%
+  hc_xAxis(
+    visible = FALSE,
+    min = -1.35,
+    max = 1.35
+  ) %>%
+  hc_yAxis(
+    visible = FALSE,
+    min = -0.15,
+    max = 1.35
+  ) %>%
+  hc_legend(enabled = FALSE) %>%
+  hc_tooltip(
+    useHTML = TRUE,
+    headerFormat = "",
+    pointFormat = paste0(
+      "<b>{point.name}</b> <i>({point.label})</i><br>",
+      "<small>Repère : {point.year}</small><br>",
+      "{point.description}"
+    )
+  )
+
+# Add rainbow arc segments in the background
+for (i in seq_len(n_seg)) {
+  seg_df <- tibble(
+    x = c(cos(thetas_smooth[i]), cos(thetas_smooth[i + 1])),
+    y = c(sin(thetas_smooth[i]), sin(thetas_smooth[i + 1]))
+  )
+  col_idx <- ceiling((i / n_seg) * length(rainbow_palette))
+  hc <- hc %>%
+    hc_add_series(
+      data = list_parse(seg_df),
+      type = "line",
+      color = rainbow_palette[col_idx],
+      lineWidth = 8,
+      marker = list(enabled = FALSE),
+      enableMouseTracking = FALSE,
+      showInLegend = FALSE
+    )
+}
+
+# Add historical period nodes along the semi-circle
+hc <- hc %>%
+  hc_add_series(
+    data = arc_points,
+    type = "scatter",
+    hcaes(x = x_arc, y = y_arc, name = name, label = label, description = description, year = year),
+    color = "#1D3557",
+    marker = list(
+      radius = 7,
+      symbol = "circle",
+      lineColor = "#FFFFFF",
+      lineWidth = 2
+    ),
+    dataLabels = list(
+      enabled = TRUE,
+      allowOverlap = TRUE,
+      format = "<b>{point.name}</b><br><span style='font-size:10px'>{point.label}</span>",
+      y = -14
+    )
+  )
+
+hc
+```
+
