@@ -1,7 +1,8 @@
 ---
 title: "les cinq étoiles"
 subtitle: "qui pointent vers Jésus-Christ"
-image: "www/img/384664main_ero_stephan_quintet_4x3_946-710_quintet.jpg"
+categories: [bib]
+image: "/www/img/384664main_ero_stephan_quintet_4x3_946-710_quintet.jpg"
 title-slide-attributes:
   data-background-image: /www/img/cinq_etoiles/384664main_ero_stephan_quintet_4x3_946-710_quintet.jpg
   data-background-size: 45%
