@@ -28,21 +28,52 @@ editor:
 ## A Noël
 
 :::::: columns
-::: {.column width="35%"}
-![Pourquoi y-a-t-il tant d'étoiles dans la Bible?](/www/img/cinq_etoiles/Designer_stars.png){width="400"}
+::: {.column width="30%"}
+![des étoiles partout!](/www/img/cinq_etoiles/Designer_stars.png){width="400"}
 
 :::
 
 ::: {.column width="8%"}
 :::
 
-::: {.column .smaller width="50%"}
+::: {.column .smaller width="55%"}
 
-- les étoiles marquent le temps et évoquent les sphères où Dieu règne.
-- Dieu applique la prévisibilité de leur trajectoire à l'annonce de la venue 
-certaine du Messie.
+- Pourquoi y-a-t-il tant d'étoiles dans les commerces ?
 
-> l'Etoile brillante c'est Jésus lui-même.
+- Pourquoi y-a-t-il tant d'étoiles dans la Bible?
+
+- Pourquoi y-a-t-il si peu de clarté dans les coeurs ?
+
+:::
+::::::
+
+::: notes
+
+:::
+
+<!-- ================================================================comment -->
+
+## La grande idée
+
+:::::: columns
+::: {.column width="15%"}
+![Pourquoi cinq étoiles?](/www/img/eureka.png){width="200"}
+
+:::
+
+::: {.column width="8%"}
+:::
+
+::: {.column .smaller width="75%"}
+
+1. Le **plan** de Dieu court **comme une étoile** sur son orbite: parfaitement prévisible et ne déraillant jamais.
+
+2. L'**étoile brillante** qui apparaît cinq fois dans la Bible: **c'est Jésus**.
+
+3. La cohérence des prophéties et de leur accomplissement **démontrent que Jésus est le Messie promis**.
+
+4. Ce qui vaut à tout homme qui croit en Jésus-Christ, **l'assurance d'un salut éternel**.
+
 :::
 ::::::
 
@@ -118,10 +149,10 @@ Matt2:2
 ::::::
 
 ::: notes
-en astronomes perspicaces, les sages étrangers avaient déduit, mieux que les 
-religieux juifs distraits que l'apparition d'une étoile sur-brillante 
+**en astronomes perspicaces, les sages étrangers avaient déduit, mieux que les 
+juifs insensibles que l'apparition d'une étoile sur-brillante 
 coïnciderait avec la naissance du grand Roi des Juifs, selon la prophétie de
-Balaam.
+Balaam.**
 
 2.  The Star of Bethlehem: "His Star in the East" Scripture: Matthew
     2:1–12 Theological Significance: The celestial announcement of the
@@ -166,8 +197,8 @@ Marc 15:34
 ::::::
 
 ::: notes
-au jour de la crucifixion l'astre du jour s'efface devant la colère de
-Dieu et Jésus s'écrie "Mon Père, pourquoi m'as-tu abandonné ? 
+**au jour de la crucifixion l'astre du jour s'efface devant la colère que
+Dieu manifeste envers le péché des hommes, et Jésus s'écrie "Mon Père, pourquoi m'as-tu abandonné ? **
 
 A solar eclipse over Jerusalem does not provide a reliable astronomical
 date for the crucifixion of Jesus. Astronomical retrocalculations and
@@ -229,7 +260,9 @@ _considérons comme d'autant plus certaine la parole des prophètes: Vous faites
 ::::::
 
 ::: notes
-les exégètes expliquent 
+**l'apôtre Pierre explique que les prophéties messianiques "illuminent" notre 
+entendement pour comprendre que Christ veut habiter en notre coeur par la foi et
+qu'Il descendra du Ciel une seconde fois, sur les nuées** 
 
 3.  The Apostolic Assurance: "Until the Morning Star Rises" Scripture: 2
     Peter 1:19 Theological Significance: Inner spiritual illumination
@@ -251,7 +284,7 @@ les exégètes expliquent
 
 :::::: columns
 ::: {.column width="25%"}
-![Ana Mendez Ferrell, Morning Star. Source: Prophetic Art Gallery.](/www/img/cinq_etoiles/dumatin_image_88d91561-ab1e-422d-a8de-7bad5232252b_small.jpg){width="400"}
+![Horse Head Nebula, Source: NASA Gallery.](/www/img/cinq_etoiles/Barnard33_HorseHead_Nebula_stsci-01hv4cg0eacm1mc07e10x19knx.png){width="400"}
 
 :::
 
@@ -262,10 +295,15 @@ les exégètes expliquent
 _Au vainqueur, à celui qui accomplit mes œuvres jusqu'à la fin, je donnerai autorité sur les nations. 27 Il les dirigera avec **un sceptre de fer**, comme on brise les vases d'argile, ainsi que moi-même j'en ai reçu le pouvoir de mon Père,_
 
 > 28 et je lui donnerai l'étoile du matin. 
+
+Apocalypse 2:28
 :::
 ::::::
 
 ::: notes
+**à ses disciples fidèles jusqu'au bout, Jésus promet le partage de Sa présence 
+lumineuse et de Son règne éternel**
+
 4.  The Promise to Overcomers: "I Will Give Him the Morning Star"
     Scripture: Revelation 2:28 Theological Significance: Shared royal
     authority and intimate fellowship with the risen Christ. Commentary
@@ -298,10 +336,17 @@ _Au vainqueur, à celui qui accomplit mes œuvres jusqu'à la fin, je donnerai a
 16 Moi Jésus, j'ai envoyé mon ange pour vous attester ces choses dans les Eglises. 
 
 > Je suis le rejeton de la **racine de David** et son descendant, **l'étoile brillante du matin**.»
+
+Apocalypse 22:16 
 :::
 ::::::
 
 ::: notes
+**L'ultime chapître de la Bible parachève la prophétie messianique 
+lorsque Jésus atteste son humanité comme descendant de David et sa divinité comme 
+l'étoile brillante du cosmos** qui aussi sûrement que l'aurore ouvrira le jour 
+éternel.**
+
 5.  Christ's Self-Identification: "The Bright and Morning Star"
     Scripture: Revelation 22:16 Theological Significance: The
     culmination of Messianic prophecy and the herald of eternity.
@@ -319,7 +364,7 @@ _Au vainqueur, à celui qui accomplit mes œuvres jusqu'à la fin, je donnerai a
 
 <!-- ================================================================comment -->
 
-## suivez la course
+## suivez sa course
 
 :::::: columns
 
