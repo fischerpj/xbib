@@ -1,5 +1,5 @@
 ---
-title: "les cinq étoiles"
+title: "cinq étoiles"
 subtitle: "qui pointent vers Jésus-Christ"
 categories: [bib]
 image: "/www/img/384664main_ero_stephan_quintet_4x3_946-710_quintet.jpg"

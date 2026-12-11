@@ -11,7 +11,7 @@ params:
   version: SG21
 ---
 
-<div id="qrcode">
+<div id="qrcode"></div>
 
 <!-- Load JS library for QRCode-->
 
