@@ -15,7 +15,7 @@ format:
     multiplex:
       secret: "17860396705995074245"
       id: "e0b4a6bcc5337383"
-      url: "http://localhost:1948"
+      url: "http://192.168.8.245:1948"
     theme: [solarized]
     css: /www/styles/two_columns.css
 editor: 
